@@ -9,10 +9,11 @@
 **Note: shortcuts are configurable only in development builds.**
 
 1. Visit the configuration page (about:addons).
-2. Add one or more custom shortcuts to that form (see below for more details).
-3. Click "Submit".
-4. Reload any open tabs.
+2. Modify the shortcuts if wanted (see below for more details).
+3. Reload any open tabs.
+4. Try the new shortcuts, if it is not working try with another keystroke (some have conflicts with the default ones)
 
+![Option Page](images/OptionPage.png)
 
 ### Supported keyboard shortcuts
 
