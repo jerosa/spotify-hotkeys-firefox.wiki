@@ -13,7 +13,7 @@
 3. Reload any open tabs.
 4. Try the new shortcuts, if it is not working try with another keystroke (some have conflicts with the default ones)
 
-![Option Page](images/OptionPage.png)
+![Option Page](https://github.com/TsunDoge/spotify-hotkeys-firefox/blob/master/images/OptionPage.png)
 
 ### Supported keyboard shortcuts
 
